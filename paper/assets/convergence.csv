@@ -1,0 +1,37 @@
+corpus,stage,model,divergences,R-hat max
+stories,Heuristic filtering,BHM,0,1.0019
+stories,Heuristic filtering,BHM + meta,0,1.0015
+stories,Heuristic filtering,BHM + meta (int.+slope),2,1.0023
+code,Heuristic filtering,BHM,0,1.0017
+code,Heuristic filtering,BHM + meta,0,1.0011
+code,Heuristic filtering,BHM + meta (int.+slope),0,1.0012
+scientific,Heuristic filtering,BHM,0,1.0017
+scientific,Heuristic filtering,BHM + meta,0,1.001
+scientific,Heuristic filtering,BHM + meta (int.+slope),0,1.0029
+books,Heuristic filtering,BHM,0,1.002
+books,Heuristic filtering,BHM + meta,0,1.0015
+books,Heuristic filtering,BHM + meta (int.+slope),0,1.0023
+natural_history,Heuristic filtering,BHM,0,1.0037
+natural_history,Heuristic filtering,BHM + meta,0,1.0012
+natural_history,Heuristic filtering,BHM + meta (int.+slope),0,1.0016
+gov_documents,Heuristic filtering,BHM,0,1.0019
+gov_documents,Heuristic filtering,BHM + meta,0,1.0023
+gov_documents,Heuristic filtering,BHM + meta (int.+slope),0,1.0014
+stories,String normalisation,BHM,0,1.0021
+stories,String normalisation,BHM + meta,0,1.0061
+code,String normalisation,BHM,0,1.0029
+code,String normalisation,BHM + meta,0,1.0019
+scientific,String normalisation,BHM,0,1.0027
+scientific,String normalisation,BHM + meta,0,1.0035
+parliament_eu,String normalisation,BHM,0,1.0026
+parliament_eu,String normalisation,BHM + meta,0,1.0028
+books,String normalisation,BHM,0,1.0041
+books,String normalisation,BHM + meta,0,1.0029
+natural_history,String normalisation,BHM,0,1.0016
+natural_history,String normalisation,BHM + meta,0,1.0022
+court_rulings,String normalisation,BHM,0,1.0023
+court_rulings,String normalisation,BHM + meta,0,1.0026
+parliament_national,String normalisation,BHM,0,1.002
+parliament_national,String normalisation,BHM + meta,0,1.0033
+gov_documents,String normalisation,BHM,0,1.0018
+gov_documents,String normalisation,BHM + meta,0,1.0031

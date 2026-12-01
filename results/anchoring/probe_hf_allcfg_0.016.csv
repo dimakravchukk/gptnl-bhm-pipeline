@@ -1,0 +1,17 @@
+corpus,corpus_dir,config,rep,max_non_alpha_ratio,runtime_s,total_docs,total_chars,n_tasks,is_anchor,alpha_cfg,log_rt_per_char,probe_power_w
+stories_str_norm,stories_str_norm,ro_alpha060,116,0.6000000000000001,960.2,150443,128790522,8,False,-0.2,-11.806556185873514,28.75
+stories_str_norm,stories_str_norm,ro_alpha065,116,0.65,955.89,150443,128790522,8,False,-0.15,-11.811054938300686,28.75
+stories_str_norm,stories_str_norm,ro_alpha075,116,0.75,934.33,150443,128790522,8,False,-0.05,-11.833868087086175,31.875
+stories_str_norm,stories_str_norm,ro_alpha080,116,0.8,914.45,150443,128790522,8,False,0.0,-11.85537499031977,30.25
+code_str_norm,code_str_norm,ro_alpha060,116,0.6000000000000001,54.24999999999999,35369,140024132,8,False,-0.2,-14.76372234472733,29.25
+code_str_norm,code_str_norm,ro_alpha065,116,0.65,53.400000000000006,35369,140024132,8,False,-0.15,-14.779514591181751,29.375
+code_str_norm,code_str_norm,ro_alpha075,116,0.75,51.38,35369,140024132,8,False,-0.05,-14.818076345466164,30.375
+code_str_norm,code_str_norm,ro_alpha080,116,0.8,51.620000000000005,35369,140024132,8,False,0.0,-14.813416142857433,27.75
+scientific_str_norm,scientific_str_norm,ro_alpha060,116,0.6000000000000001,1000.51,3140,187482944,8,False,-0.2,-12.140933284927474,28.5
+scientific_str_norm,scientific_str_norm,ro_alpha065,116,0.65,981.5700000000002,3140,187482944,8,False,-0.15,-12.160045103321336,29.0
+scientific_str_norm,scientific_str_norm,ro_alpha075,116,0.75,781.4699999999999,3140,187482944,8,False,-0.05,-12.38802167249504,30.0
+scientific_str_norm,scientific_str_norm,ro_alpha080,116,0.8,675.5699999999999,3140,187482944,8,False,0.0,-12.533641654929454,31.125
+natural_history_str_norm,natural_history_str_norm,ro_alpha060,116,0.6000000000000001,71.74,284,14324902,8,False,-0.2,-12.204461507250803,30.75
+natural_history_str_norm,natural_history_str_norm,ro_alpha065,116,0.65,66.48,284,14324902,8,False,-0.15,-12.280608828807749,30.25
+natural_history_str_norm,natural_history_str_norm,ro_alpha075,116,0.75,55.989999999999995,284,14324902,8,False,-0.05,-12.452336875994138,32.75
+natural_history_str_norm,natural_history_str_norm,ro_alpha080,116,0.8,50.99000000000001,284,14324902,8,False,0.0,-12.545880444287878,29.5

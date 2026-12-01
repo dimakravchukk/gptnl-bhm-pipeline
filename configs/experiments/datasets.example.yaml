@@ -1,0 +1,44 @@
+# Copy to datasets.yaml (gitignored) and point at your own input paths.
+# grid.py falls back to this example when datasets.yaml is missing.
+# Dataset short-name → absolute input path.
+# Downstream stages (hf outputs used as inputs) use the same scheme.
+
+# === Raw source datasets ===
+parliament_eu:     ${CE_PROJECT_DIR}/shared/parliament_eu_32files
+stories:        ${CE_PROJECT_DIR}/datasets/stories
+stories_10pct:  ${CE_PROJECT_DIR}/shared/stories_32files_10pct
+stories_25pct:  ${CE_PROJECT_DIR}/shared/stories_32files_25pct
+stories_50pct:  ${CE_PROJECT_DIR}/shared/stories_32files_50pct
+stories_100pct: ${CE_PROJECT_DIR}/shared/stories_32files_100pct
+code:         ${CE_PROJECT_DIR}/datasets/code
+scientific:       ${CE_PROJECT_DIR}/datasets/scientific
+books:          ${CE_PROJECT_DIR}/datasets/books
+natural_history:         ${CE_PROJECT_DIR}/datasets/natural_history
+gov_documents:            ${CE_PROJECT_DIR}/datasets/gov_documents
+parliament_national:       ${CE_PROJECT_DIR}/datasets/parliament_national
+court_rulings:       ${CE_PROJECT_DIR}/datasets/court_rulings
+small_court_rulings: ${CE_PROJECT_DIR}/datasets/court_rulings
+small_parliament_national: ${CE_PROJECT_DIR}/datasets/parliament_national
+small_scientific: ${CE_PROJECT_DIR}/datasets/scientific
+
+
+# === Heuristic-filtering outputs ===
+parliament_eu_hf:  ${CE_EXPERIMENTS_DIR}/heuristic_filtering/parliament_eu/default__32t_16c__r1/output
+stories_hf:     ${CE_EXPERIMENTS_DIR}/heuristic_filtering/stories/default__32t_16c__r1/output
+gov_documents_hf:         ${CE_EXPERIMENTS_DIR}/heuristic_filtering/gov_documents_str_norm/default__16t_4tpj_64c__r1/output
+scientific_hf:    ${CE_EXPERIMENTS_DIR}/heuristic_filtering/scientific_str_norm/default__16t_4tpj_64c__r1/output
+code_hf:      ${CE_EXPERIMENTS_DIR}/heuristic_filtering/code_str_norm/default__16t_4tpj_64c__r1/output
+
+# === String-normalisation outputs ===
+stories_str_norm:        ${CE_EXPERIMENTS_DIR}/string_normalization/stories/default__16t_16c__r1/output
+stories_str_norm_32t:    ${CE_EXPERIMENTS_DIR}/string_normalization/stories/default__32t_8tpj_128c__r1/output
+gov_documents_str_norm:            ${CE_EXPERIMENTS_DIR}/string_normalization/gov_documents/default__16t_4tpj_64c__r1/output
+gov_documents_str_norm_32t:        ${CE_EXPERIMENTS_DIR}/string_normalization/gov_documents/default__32t_8tpj_128c__r1/output
+code_str_norm:         ${CE_EXPERIMENTS_DIR}/string_normalization/code/default__16t_4tpj_64c__r1/output
+code_str_norm_32t:     ${CE_EXPERIMENTS_DIR}/string_normalization/code/default__32t_8tpj_128c__r1/output
+small_code_str_norm:   ${CE_EXPERIMENTS_DIR}/string_normalization/code/default__16t_4tpj_64c__r1/output
+scientific_str_norm:       ${CE_EXPERIMENTS_DIR}/string_normalization/scientific/default__16t_4tpj_64c__r1/output
+small_scientific_str_norm: ${CE_EXPERIMENTS_DIR}/string_normalization/scientific/default__16t_4tpj_64c__r1/output
+books_str_norm_8t:       ${CE_EXPERIMENTS_DIR}/string_normalization/books/default__8t_8tpj_128c__r1/output
+natural_history_str_norm_8t:      ${CE_EXPERIMENTS_DIR}/string_normalization/natural_history/default__8t_8tpj_128c__r1/output
+

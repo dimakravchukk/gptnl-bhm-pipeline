@@ -1,0 +1,497 @@
+# Experiment grid definitions.
+# configs_group references a group name in configs/<stage>.yaml.
+# configs: all  →  every key in that group (expanded by grid.py).
+
+# ── Heuristic filtering ────────────────────────────────────────────────────────
+
+stories_docs_scaling:
+  stage: heuristic_filtering
+  configs_group: ablations
+  configs: all
+  datasets: [stories_25pct, stories_100pct]
+  n_tasks: [16]
+  cpus_per_task: [16]
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+parliament_eu_hf:
+  stage: heuristic_filtering
+  configs_group: ablations
+  configs: all
+  datasets: [parliament_eu]
+  n_tasks: [4, 8, 16, 32]
+  cpus_per_task: [16]
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+parliament_eu_cpt1_hf:
+  stage: heuristic_filtering
+  configs_group: ablations
+  configs: [default]
+  datasets: [parliament_eu]
+  n_tasks: [16]
+  cpus_per_task: [1]
+  replicates: 1
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+smoke_test:
+  stage: heuristic_filtering
+  configs_group: smoke_test
+  configs: [smoke_test]
+  datasets: [code]
+  n_tasks: [16]
+  cpus_per_task: [16]
+  replicates: 4
+  partition: rome
+  time: "00:30:00"
+  limit: 10000
+
+parallel_4_hf_test:
+  stage: heuristic_filtering
+  configs_group: ablations
+  configs: [default]
+  datasets: [parliament_eu]
+  n_tasks: [16]
+  cpus_per_task: [64]
+  tasks_per_job: 4
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+parallel_8_hf_test:
+  stage: heuristic_filtering
+  configs_group: ablations
+  configs: [default]
+  datasets: [parliament_eu]
+  n_tasks: [16]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+parallel_4_hf_no_lang:
+  stage: heuristic_filtering
+  configs_group: ablations
+  configs: [no_language]
+  datasets: [parliament_eu]
+  n_tasks: [16]
+  cpus_per_task: [64]
+  tasks_per_job: 4
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+parallel_8_hf_no_lang:
+  stage: heuristic_filtering
+  configs_group: ablations
+  configs: [no_language]
+  datasets: [parliament_eu]
+  n_tasks: [16]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+parallel_32_hf_test:
+  stage: heuristic_filtering
+  configs_group: ablations
+  configs: [default]
+  datasets: [parliament_eu, stories]
+  n_tasks: [32]
+  cpus_per_task: [128]
+  tasks_per_job: 32
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+hf_parallel_4tpj_str_norm:
+  stage: heuristic_filtering
+  configs_group: ablations
+  configs: [default]
+  datasets: [gov_documents_str_norm, code_str_norm, stories_str_norm, scientific_str_norm]
+  n_tasks: [16]
+  cpus_per_task: [64]
+  tasks_per_job: 4
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+stories_ro_alpha_sweep:
+  stage: heuristic_filtering
+  configs_group: ro_alpha_sweep
+  configs: all
+  datasets: [stories_str_norm]
+  n_tasks: [16]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+stories_32t_ro_alpha_sweep:
+  stage: heuristic_filtering
+  configs_group: ro_alpha_sweep
+  configs: all
+  datasets: [stories_str_norm_32t]
+  n_tasks: [32]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+gov_documents_ro_alpha_sweep:
+  stage: heuristic_filtering
+  configs_group: ro_alpha_sweep
+  configs: all
+  datasets: [gov_documents_str_norm]
+  n_tasks: [16]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "04:00:00"
+  limit: -1
+
+scientific_ro_alpha_sweep:
+  stage: heuristic_filtering
+  configs_group: ro_alpha_sweep
+  configs: all
+  datasets: [scientific_str_norm]
+  n_tasks: [16]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "04:00:00"
+  limit: -1
+
+gov_documents_32t_ro_alpha_sweep:
+  stage: heuristic_filtering
+  configs_group: ro_alpha_sweep
+  configs: all
+  datasets: [gov_documents_str_norm_32t]
+  n_tasks: [32]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+code_ro_alpha_sweep:
+  stage: heuristic_filtering
+  configs_group: ro_alpha_sweep
+  configs: all
+  datasets: [code_str_norm_32t]
+  n_tasks: [32]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "04:00:00"
+  limit: -1
+
+small_code_str_norm:
+  stage: heuristic_filtering
+  configs_group: ro_alpha_sweep
+  configs: all
+  datasets: [small_code_str_norm]
+  n_tasks: [16]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 1
+  partition: rome
+  time: "04:00:00"
+  limit: 1000
+
+small_scientific_str_norm:
+  stage: heuristic_filtering
+  configs_group: ro_alpha_sweep
+  configs: all
+  datasets: [small_scientific_str_norm]
+  n_tasks: [16]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 1
+  partition: rome
+  time: "04:00:00"
+  limit: 1000
+
+hf_small_str_norm_8t:
+  stage: heuristic_filtering
+  configs_group: ablations
+  configs: [default]
+  datasets: [books_str_norm_8t, natural_history_str_norm_8t]
+  n_tasks: [8]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+hf_small_str_norm_8t_ro_alpha_sweep:
+  stage: heuristic_filtering
+  configs_group: ro_alpha_sweep
+  configs: all
+  datasets: [books_str_norm_8t, natural_history_str_norm_8t]
+  n_tasks: [8]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+# ── Toxic language detection ───────────────────────────────────────────────────
+
+toxic_language_detection:
+  stage: toxic_language_detection
+  configs_group: main
+  configs: [default]
+  datasets: [parliament_eu_hf]
+  n_tasks: [16]
+  cpus_per_task: [16]
+  replicates: 3
+  partition: rome
+  time: "04:00:00"
+  limit: -1
+
+toxic_full:
+  stage: toxic_language_detection
+  configs_group: main
+  configs: all
+  datasets: [parliament_eu_hf, stories_hf]
+  n_tasks: [4, 8, 16, 32]
+  cpus_per_task: [16]
+  replicates: 3
+  partition: rome
+  time: "04:00:00"
+  limit: -1
+
+toxic_str_norm_hf_r1:
+  stage: toxic_language_detection
+  configs_group: main
+  configs: [default]
+  datasets: [gov_documents_hf, code_hf, scientific_hf, stories_hf]
+  n_tasks: [16]
+  cpus_per_task: [64]
+  tasks_per_job: 4
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 1
+  partition: rome
+  time: "01:00:00"
+  limit: 200
+
+# ── String normalisation ───────────────────────────────────────────────────────
+
+string_normalization_stories:
+  stage: string_normalization
+  configs_group: main
+  configs: all
+  datasets: [stories]
+  n_tasks: [16]
+  cpus_per_task: [16]
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+string_normalization_parliament_eu:
+  stage: string_normalization
+  configs_group: main
+  configs: all
+  datasets: [parliament_eu]
+  n_tasks: [8]
+  cpus_per_task: [16]
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+string_normalization_parallel_4tpj:
+  stage: string_normalization
+  configs_group: main
+  configs: all
+  datasets: [gov_documents, code, stories, scientific]
+  n_tasks: [16]
+  cpus_per_task: [64]
+  tasks_per_job: 4
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 3
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+string_normalization_32t_8tpj:
+  stage: string_normalization
+  configs_group: main
+  configs: [default]
+  datasets: [code, stories, gov_documents]
+  n_tasks: [32]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 1
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+string_normalization_small_8t:
+  stage: string_normalization
+  configs_group: main
+  configs: [default]
+  datasets: [books, natural_history]
+  n_tasks: [8]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 1
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+anchor_str_norm_forms:
+  stage: string_normalization
+  configs_group: main
+  configs: [NFC, NFD, NFKC]
+  datasets: [small_court_rulings, small_parliament_national, small_scientific]
+  n_tasks: [8]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 1
+  partition: rome
+  time: "02:00:00"
+  limit: 1000
+
+# ── Anchoring probes (preprocess/make_probes.py) ───────────────────────────────
+# One job = one corpus x one config x one probe size; 8 shards -> 8 tasks,
+# one shard per rank. datasets are corpus short names; each is expanded to
+# <corpus>_probe<per mille> with input_folder
+# <probe_root>/<stage>/<corpus>/size_<frac>/data. Probes marked infeasible in
+# <probe_root>/summary.csv are skipped.
+#   Arm 1: size sweep at the central config (ro_alpha065 / NFC).
+#   Arm 2: the remaining configs at size 0.016.
+
+probe_hf_size_sweep:
+  stage: heuristic_filtering
+  configs_group: ro_alpha_sweep
+  configs: [ro_alpha065]
+  datasets: [stories, code, scientific, books, natural_history, gov_documents]
+  probe_sizes: [0.001, 0.004, 0.016, 0.064]
+  probe_root: ${CE_PROJECT_DIR}/shared/probes
+  n_tasks: [8]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 1
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+probe_hf_configs:
+  stage: heuristic_filtering
+  configs_group: ro_alpha_sweep
+  configs: [ro_alpha060, ro_alpha075, ro_alpha080]
+  datasets: [stories, code, scientific, books, natural_history, gov_documents]
+  probe_sizes: [0.016]
+  probe_root: ${CE_PROJECT_DIR}/shared/probes
+  n_tasks: [8]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 1
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+probe_sn_size_sweep:
+  stage: string_normalization
+  configs_group: main
+  configs: [NFC]
+  datasets: [stories, code, scientific, parliament_eu, books, natural_history, court_rulings, parliament_national, gov_documents]
+  probe_sizes: [0.001, 0.004, 0.016, 0.064]
+  probe_root: ${CE_PROJECT_DIR}/shared/probes
+  n_tasks: [8]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 1
+  partition: rome
+  time: "02:00:00"
+  limit: -1
+
+probe_sn_configs:
+  stage: string_normalization
+  configs_group: main
+  configs: [NFD, NFKC]
+  datasets: [stories, code, scientific, parliament_eu, books, natural_history, court_rulings, parliament_national, gov_documents]
+  probe_sizes: [0.016]
+  probe_root: ${CE_PROJECT_DIR}/shared/probes
+  n_tasks: [8]
+  cpus_per_task: [128]
+  tasks_per_job: 8
+  parallel_tasks_per_job: true
+  hpc_mem_per_cpu_gb: 1
+  replicates: 1
+  partition: rome
+  time: "02:00:00"
+  limit: -1

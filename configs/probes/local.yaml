@@ -1,0 +1,34 @@
+# Local development config: both stages read the synthetic mock corpora
+# (python mock_data/make_mock_data.py). The probes are only for building and
+# testing the preprocessor, not for measurements.
+# full_corpus_chars is omitted: it is then taken from the scan of the inputs.
+
+master_seed: 20261022
+n_workers: 8
+size_fractions: [0.001, 0.004, 0.016, 0.064]
+oversample: 1.5            # p = min(1, oversample * largest fraction)
+max_ratio: 1.10
+min_docs_per_worker: 4
+text_column: text          # default; override per corpus with text_column:
+id_column: id
+glob: "**/*.parquet"
+output_root: ../../mock_data/probes  # relative to this file
+
+inputs:
+  string_normalization:
+    stories:    {path: ../../mock_data/stories}
+    code:     {path: ../../mock_data/code}
+    scientific:   {path: ../../mock_data/scientific}
+    parliament_eu: {path: ../../mock_data/parliament_eu}
+    books:      {path: ../../mock_data/books}
+    natural_history:     {path: ../../mock_data/natural_history}
+    court_rulings:   {path: ../../mock_data/court_rulings}
+    parliament_national:   {path: ../../mock_data/parliament_national}
+    gov_documents:        {path: ../../mock_data/gov_documents}
+  heuristic_filtering:
+    stories:    {path: ../../mock_data/stories}
+    code:     {path: ../../mock_data/code}
+    scientific:   {path: ../../mock_data/scientific}
+    books:      {path: ../../mock_data/books}
+    natural_history:     {path: ../../mock_data/natural_history}
+    gov_documents:        {path: ../../mock_data/gov_documents}

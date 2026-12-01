@@ -1,0 +1,7 @@
+run_id,corpus,normalization_form,n_tasks,runtime_s,total_chars,total_docs,replicate,is_anchor,log_rt_per_char,log_n_tasks,form_idx,probe_power_w
+probe_string_normalization_stories_NFC_p001_r1,stories,NFC,8,9.413598424966494,8050569,9450,r101,False,-13.659098045273732,2.0794415416798357,0,43.166666666666664
+probe_string_normalization_code_NFC_p001_r1,code,NFC,8,10.345293497008695,8755079,2257,r101,False,-13.648612865376853,2.0794415416798357,0,25.25
+probe_string_normalization_scientific_NFC_p001_r1,scientific,NFC,8,11.888727678999883,11738928,177,r101,False,-13.802830359116903,2.0794415416798357,0,64.61690349999999
+probe_string_normalization_court_rulings_NFC_p001_r1,court_rulings,NFC,8,21.08046184122213,13395738,1316,r101,False,-13.362100522218386,2.0794415416798357,0,51.09319825
+probe_string_normalization_parliament_national_NFC_p001_r1,parliament_national,NFC,8,7.727336567995053,7857430,400,r101,False,-13.832205893529853,2.0794415416798357,0,30.0
+probe_string_normalization_gov_documents_NFC_p001_r1,gov_documents,NFC,8,10.53413441701082,11963870,4283,r101,False,-13.94278095146102,2.0794415416798357,0,25.428571428571427

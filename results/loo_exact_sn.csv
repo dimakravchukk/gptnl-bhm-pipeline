@@ -1,0 +1,4 @@
+row,role,corpus,normalization_form,pareto_k,pit_psis,pit_exact,refit_divergences,refit_rhat_max
+105,flagged,code,NFC,0.8177113257268994,1.0,1.0,0,1.0055221529180844
+106,flagged,code,NFC,0.7314598312157329,1.0,1.0,0,1.0039360168248719
+32,control,books,NFC,0.1847709547794586,0.6942690014839172,0.6775,0,1.0039531921133305

@@ -1,0 +1,17 @@
+model,stage,94%,$<$.03,$<$.1,$>$.97,Mean
+BHM (LOO),Heuristic filtering,--,1.1,9.5,7.4,0.48
+BHM (in-sample),Heuristic filtering,93.7,0.0,7.4,6.3,0.49
+Complete pooling,Heuristic filtering,100,17.9,17.9,0.0,0.55
+No pooling,Heuristic filtering,93.7,0.0,7.4,6.3,0.49
+Random forest,Heuristic filtering,100,0.0,2.1,0.0,0.54
+Gradient boosting,Heuristic filtering,100,0.0,2.1,0.0,0.55
+Gaussian process,Heuristic filtering,93.7,3.2,3.2,3.2,0.50
+MLP,Heuristic filtering,93.7,3.2,3.2,3.2,0.51
+BHM (LOO),String normalisation,--,2.0,7.2,2.6,0.49
+BHM (in-sample),String normalisation,96.7,1.3,6.5,2.0,0.49
+Complete pooling,String normalisation,92.2,0.0,5.2,7.8,0.48
+No pooling,String normalisation,96.7,1.3,6.5,2.0,0.49
+Random forest,String normalisation,96.1,3.9,20.9,0.0,0.53
+Gradient boosting,String normalisation,96.1,3.9,20.3,0.0,0.53
+Gaussian process,String normalisation,93.5,7.2,17.0,0.0,0.53
+MLP,String normalisation,96.1,3.9,20.9,0.0,0.52

@@ -1,0 +1,7 @@
+corpus,corpus_dir,config,rep,max_non_alpha_ratio,runtime_s,total_docs,total_chars,n_tasks,is_anchor,alpha_cfg,log_rt_per_char,probe_power_w
+stories_str_norm,stories_str_norm,ro_alpha065,164,0.65,3829.000000000001,598393,515160431,8,False,-0.15,-11.80962997514438,29.0
+code_str_norm,code_str_norm,ro_alpha065,164,0.65,206.39,140556,560071618,8,False,-0.15,-14.813807639980762,29.5
+scientific_str_norm,scientific_str_norm,ro_alpha065,164,0.65,3873.76,12414,749601270,8,False,-0.15,-12.173071092547454,28.25
+books_str_norm,books_str_norm,ro_alpha065,164,0.65,576.28,239,112166025,8,False,-0.15,-12.178897044017525,29.375
+natural_history_str_norm,natural_history_str_norm,ro_alpha065,164,0.65,274.26,1092,57299654,8,False,-0.15,-12.249728581700616,30.25
+gov_documents_str_norm,gov_documents_str_norm,ro_alpha065,164,0.65,2013.57,214811,763107441,8,False,-0.15,-12.845244848206711,29.75

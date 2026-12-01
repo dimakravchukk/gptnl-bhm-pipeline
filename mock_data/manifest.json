@@ -1,0 +1,155 @@
+[
+  {
+    "corpus": "stories",
+    "n_docs": 33725,
+    "total_chars": 47397596,
+    "mean_chars": 1405.414262416605,
+    "max_chars": 7552,
+    "columns": [
+      "id",
+      "source",
+      "language",
+      "license",
+      "n_char",
+      "avg_word_length",
+      "text",
+      "title"
+    ]
+  },
+  {
+    "corpus": "code",
+    "n_docs": 12045,
+    "total_chars": 48101088,
+    "mean_chars": 3993.4485678704855,
+    "max_chars": 346327,
+    "columns": [
+      "id",
+      "source",
+      "language",
+      "license",
+      "n_char",
+      "text",
+      "avg_word_length",
+      "title"
+    ]
+  },
+  {
+    "corpus": "scientific",
+    "n_docs": 966,
+    "total_chars": 49512652,
+    "mean_chars": 51255.333333333336,
+    "max_chars": 304911,
+    "columns": [
+      "id",
+      "source",
+      "language",
+      "license",
+      "text",
+      "n_char",
+      "avg_word_length",
+      "title"
+    ]
+  },
+  {
+    "corpus": "parliament_eu",
+    "n_docs": 256,
+    "total_chars": 91745868,
+    "mean_chars": 358382.296875,
+    "max_chars": 868323,
+    "columns": [
+      "id",
+      "source",
+      "text",
+      "language",
+      "license",
+      "n_char",
+      "avg_word_length",
+      "title"
+    ]
+  },
+  {
+    "corpus": "books",
+    "n_docs": 156,
+    "total_chars": 134581391,
+    "mean_chars": 862701.2243589744,
+    "max_chars": 3760830,
+    "columns": [
+      "id",
+      "source",
+      "language",
+      "license",
+      "n_char",
+      "text",
+      "avg_word_length",
+      "title"
+    ]
+  },
+  {
+    "corpus": "natural_history",
+    "n_docs": 1032,
+    "total_chars": 41069681,
+    "mean_chars": 39796.20251937985,
+    "max_chars": 1247820,
+    "columns": [
+      "id",
+      "source",
+      "language",
+      "text",
+      "license",
+      "n_char",
+      "avg_word_length",
+      "title"
+    ]
+  },
+  {
+    "corpus": "court_rulings",
+    "n_docs": 4009,
+    "total_chars": 50359870,
+    "mean_chars": 12561.703666749812,
+    "max_chars": 346679,
+    "columns": [
+      "id",
+      "source",
+      "language",
+      "license",
+      "text",
+      "n_char",
+      "avg_word_length",
+      "title"
+    ]
+  },
+  {
+    "corpus": "parliament_national",
+    "n_docs": 1656,
+    "total_chars": 41940241,
+    "mean_chars": 25326.232487922705,
+    "max_chars": 1370361,
+    "columns": [
+      "id",
+      "source",
+      "language",
+      "text",
+      "license",
+      "n_char",
+      "avg_word_length",
+      "title"
+    ]
+  },
+  {
+    "corpus": "gov_documents",
+    "n_docs": 21049,
+    "total_chars": 49911730,
+    "mean_chars": 2371.21620979619,
+    "max_chars": 61736,
+    "columns": [
+      "id",
+      "source",
+      "language",
+      "license",
+      "text",
+      "n_char",
+      "avg_word_length",
+      "title"
+    ]
+  }
+]

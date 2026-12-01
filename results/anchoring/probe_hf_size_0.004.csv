@@ -1,0 +1,5 @@
+corpus,corpus_dir,config,rep,max_non_alpha_ratio,runtime_s,total_docs,total_chars,n_tasks,is_anchor,alpha_cfg,log_rt_per_char,probe_power_w
+stories_str_norm,stories_str_norm,ro_alpha065,104,0.65,240.04,37523,32198631,8,False,-0.15,-11.806628917961564,27.0
+code_str_norm,code_str_norm,ro_alpha065,104,0.65,15.77,8741,35019439,8,False,-0.15,-14.613304464301246,25.75
+scientific_str_norm,scientific_str_norm,ro_alpha065,104,0.65,246.07,789,46900985,8,False,-0.15,-12.157933187027751,27.375
+gov_documents_str_norm,gov_documents_str_norm,ro_alpha065,104,0.65,169.74,17666,47693896,8,False,-0.15,-12.546046126671612,30.75

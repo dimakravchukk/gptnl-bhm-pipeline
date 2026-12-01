@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large binary outputs — keep .nc fits and CSVs in results/ but exclude
+# anything generated mid-session that shouldn't be versioned
+results/_tmp_*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Snellius scratch / SLURM logs (too large, environment-specific)
+/experiments/
+metadata.csv
+*.log
+# Local mock corpus data (regenerate with mock_data/make_mock_data.py)
+mock_data/*/
+mock_data/.raw/
+mock_data/probes/
+
+# cluster-specific dataset paths (copy from your own setup)
+configs/experiments/datasets.yaml

@@ -1,0 +1,2 @@
+row,role,corpus,config,pareto_k,pit_psis,pit_exact,refit_divergences,refit_rhat_max
+42,control,gov_documents_str_norm,ro_alpha075,0.1464770398662732,0.8695552945137024,0.872125,0,1.0017119228543632
